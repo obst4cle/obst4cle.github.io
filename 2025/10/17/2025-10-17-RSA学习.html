@@ -17,12 +17,12 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha256-5eIC48iZUHmSlSUz9XtjRyK2mzQkHScZY1WdMaoz74E=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"example.com","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.21.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":false,"copycode":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js"></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"obstacle.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.21.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":false,"copycode":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js"></script>
 
     <meta name="description" content="1.构造格解决RSA中m&gt;n问题首先我们肯定都对RSA加密以及解密原理有了一定认识，比如加密的这句代码：$c&#x3D;m^e\mod(n)$通过这种方式来得到我们的密文c，但是这个方法有个前提就是m必须小于于n，原因下面再提。然后再看解密，$m&#x3D;c^d \mod(n)$可以通过欧拉定理来证明这个过程得到$c^d\mod(n)&#x3D;m\mod(n)$,显然我们能发现如果m大于">
 <meta property="og:type" content="article">
 <meta property="og:title" content="RSA学习">
-<meta property="og:url" content="http://example.com/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html">
+<meta property="og:url" content="https://obstacle.top/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html">
 <meta property="og:site_name" content="obstacle的个人空间">
 <meta property="og:description" content="1.构造格解决RSA中m&gt;n问题首先我们肯定都对RSA加密以及解密原理有了一定认识，比如加密的这句代码：$c&#x3D;m^e\mod(n)$通过这种方式来得到我们的密文c，但是这个方法有个前提就是m必须小于于n，原因下面再提。然后再看解密，$m&#x3D;c^d \mod(n)$可以通过欧拉定理来证明这个过程得到$c^d\mod(n)&#x3D;m\mod(n)$,显然我们能发现如果m大于">
 <meta property="og:locale" content="zh_CN">
@@ -33,11 +33,11 @@
 <meta name="twitter:card" content="summary">
 
 
-<link rel="canonical" href="http://example.com/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html">
+<link rel="canonical" href="https://obstacle.top/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html">
 
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"http://example.com/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html","path":"2025/10/17/2025-10-17-RSA学习.html","title":"RSA学习"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://obstacle.top/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html","path":"2025/10/17/2025-10-17-RSA学习.html","title":"RSA学习"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>RSA学习 | obstacle的个人空间</title>
@@ -149,7 +149,7 @@
     <img class="site-author-image" itemprop="image" alt="瑞典厨师长"
       src="/images/qq.jpg">
   <p class="site-author-name" itemprop="name">瑞典厨师长</p>
-  <div class="site-description" itemprop="description">不要温和地走进那个良夜</div>
+  <div class="site-description" itemprop="description">世界不是非黑即白,而是一道精致的灰</div>
 </div>
 <div class="site-state-wrap animated">
   <nav class="site-state">
@@ -193,7 +193,7 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html">
+    <link itemprop="mainEntityOfPage" href="https://obstacle.top/2025/10/17/2025-10-17-RSA%E5%AD%A6%E4%B9%A0.html">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/images/qq.jpg">
@@ -202,7 +202,7 @@
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
       <meta itemprop="name" content="obstacle的个人空间">
-      <meta itemprop="description" content="不要温和地走进那个良夜">
+      <meta itemprop="description" content="世界不是非黑即白,而是一道精致的灰">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
@@ -255,7 +255,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>2.9k</span>
+      <span>2.8k</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
@@ -273,13 +273,73 @@
     
     
     <div class="post-body" itemprop="articleBody"><h1 id="1-构造格解决RSA中m-n问题"><a href="#1-构造格解决RSA中m-n问题" class="headerlink" title="1.构造格解决RSA中m&gt;n问题"></a>1.构造格解决RSA中m&gt;n问题</h1><p>首先我们肯定都对RSA加密以及解密原理有了一定认识，比如加密的这句代码：$c&#x3D;m^e\mod(n)$通过这种方式来得到我们的密文c，但是这个方法有个前提就是m必须小于于n，原因下面再提。然后再看解密，$m&#x3D;c^d \mod(n)$可以通过欧拉定理来证明这个过程得到$c^d\mod(n)&#x3D;m\mod(n)$,显然我们能发现如果m大于n会导致得到的密文$newm&#x3D;m\mod(n)$，我们得到的是newm，而不是m，所以就不完整了，自然还原出来的明文多半就是乱码，那么如何处理这类m&gt;n的问题就是要学习的构造格。学习参考：<a target="_blank" rel="noopener" href="https://tangcuxiaojikuai.xyz/post/94c7e291.html">2024-NSSCTF-密码工坊非官方dlc-wp-crypto | 糖醋小鸡块的blog</a></p>
-<h2 id="例题"><a href="#例题" class="headerlink" title="例题"></a>例题</h2><h3 id="1-1-2024羊城杯crypto-RSA-loss"><a href="#1-1-2024羊城杯crypto-RSA-loss" class="headerlink" title="1.1 2024羊城杯crypto RSA_loss"></a>1.1 2024羊城杯crypto RSA_loss</h3><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *</span><br><span class="line"><span class="keyword">from</span> gmpy2 <span class="keyword">import</span> *</span><br><span class="line">p = getPrime(<span class="number">100</span>)</span><br><span class="line">q = getPrime(<span class="number">100</span>)</span><br><span class="line">n = p * q</span><br><span class="line">e = <span class="number">65537</span></span><br><span class="line">message = <span class="string">b&quot;&quot;</span></span><br><span class="line">m = bytes_to_long(message)</span><br><span class="line">c = <span class="built_in">pow</span>(m, e, n)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&#x27;c = <span class="subst">&#123;c&#125;</span>&#x27;</span>)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&#x27;p = <span class="subst">&#123;p&#125;</span>&#x27;</span>)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&#x27;q = <span class="subst">&#123;q&#125;</span>&#x27;</span>)</span><br><span class="line">d = invert(e,(p-<span class="number">1</span>)*(q-<span class="number">1</span>))</span><br><span class="line">newm = <span class="built_in">pow</span>(c, d, n)</span><br><span class="line"><span class="built_in">print</span>(long_to_bytes(newm))</span><br><span class="line"><span class="comment">#c = 356435791209686635044593929546092486613929446770721636839137</span></span><br><span class="line"><span class="comment">#p = 898278915648707936019913202333</span></span><br><span class="line"><span class="comment">#q = 814090608763917394723955024893</span></span><br><span class="line"><span class="comment">#b&#x27;X\xee\x1ey\x88\x01dX\xf6i\x91\x80h\xf4\x1f!\xa7&quot;\x0c\x9a\x06\xc8\x06\x81\x15&#x27;</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h2 id="例题"><a href="#例题" class="headerlink" title="例题"></a>例题</h2><h3 id="1-1-2024羊城杯crypto-RSA-loss"><a href="#1-1-2024羊城杯crypto-RSA-loss" class="headerlink" title="1.1 2024羊城杯crypto RSA_loss"></a>1.1 2024羊城杯crypto RSA_loss</h3><pre><code class="highlight python"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *
+<span class="keyword">from</span> gmpy2 <span class="keyword">import</span> *
+p = getPrime(<span class="number">100</span>)
+q = getPrime(<span class="number">100</span>)
+n = p * q
+e = <span class="number">65537</span>
+message = <span class="string">b&quot;&quot;</span>
+m = bytes_to_long(message)
+c = <span class="built_in">pow</span>(m, e, n)
+<span class="built_in">print</span>(<span class="string">f&#x27;c = <span class="subst">&#123;c&#125;</span>&#x27;</span>)
+<span class="built_in">print</span>(<span class="string">f&#x27;p = <span class="subst">&#123;p&#125;</span>&#x27;</span>)
+<span class="built_in">print</span>(<span class="string">f&#x27;q = <span class="subst">&#123;q&#125;</span>&#x27;</span>)
+d = invert(e,(p-<span class="number">1</span>)*(q-<span class="number">1</span>))
+newm = <span class="built_in">pow</span>(c, d, n)
+<span class="built_in">print</span>(long_to_bytes(newm))
+<span class="comment">#c = 356435791209686635044593929546092486613929446770721636839137</span>
+<span class="comment">#p = 898278915648707936019913202333</span>
+<span class="comment">#q = 814090608763917394723955024893</span>
+<span class="comment">#b&#x27;X\xee\x1ey\x88\x01dX\xf6i\x91\x80h\xf4\x1f!\xa7&quot;\x0c\x9a\x06\xc8\x06\x81\x15&#x27;</span>
+</code></pre>
 
 <p>由题目可以知道进行了一个加密再解密的过程，最后解出来是乱码的原因也就是在于m大于n导致数据丢失了。</p>
 <p>我们先猜测message范围是所有数字大小字母以及下划线，那么对应的ASCII码范围就在（48，128）之间，假设message长度为le，那么：<br>$$<br>m&#x3D;256^{le-7}*pre+256m_0+suf<br>$$<br>(其中pre&#x3D;b’DASCTF{‘,suf&#x3D;b’}’,m_0为括号中间部分)。</p>
 <p>那么就有：<br>$$<br>c&#x3D;(256^{le-7}*pre+256m_0+suf)\mod(n)<br>$$<br>就能得到$m_0 \mod(n)$的值：<br>$$<br>m_0&#x3D;256^{-1}(c-256^{le-7}pre-suf)\mod(n)<br>$$<br>然和记$m_0$每个字节为$s_i$从而用ascii的角度将其表示为：<br>$$<br>m_0&#x3D;\sum_{i&#x3D;0}^{le-9}256^{i}s_i&#x3D;s_0+256s_1+256^{2}s_2+…+256^{le-9}s_{le-9}\mod(n)<br>$$<br>即可以写成：<br>$$<br>m_0&#x3D;\sum_{i&#x3D;0}^{le-9}256^is_i+kn<br>$$<br>就可以构造格来找目标向量:</p>
 <p>$$<br>M &#x3D; \left(<br>\begin{array}{*{7}{c}}<br>1 &amp;0 &amp;0 &amp;0 &amp; 0&amp; 0&amp; 1\\<br>0&amp; 1 &amp; 0&amp; 0&amp; 0&amp; 0&amp; 256\\<br>0&amp; 0&amp; \ddots &amp; 0&amp;0 &amp;0 &amp; \vdots\\<br>0&amp; 0&amp;0 &amp; \ddots &amp; 0&amp;0 &amp; \vdots\\<br>0&amp; 0&amp; 0&amp; 0&amp; 1 &amp; 0&amp; 256^{le-9}\\<br>0&amp; 0&amp; 0&amp; 0&amp;0 &amp; 1 &amp; -m_0\\<br>0&amp;0 &amp; 0&amp;0 &amp; 0&amp;0 &amp; n\\<br>\end{array}<br>\right)<br>$$<br>有:<br>$$<br>(s_0,s_1,…,s_{le-9},1,k)*M&#x3D;(s_0,s_1,…,s_{le-9},1,0)<br>$$<br>这样解出来的向量预期就在48-128之间，范围太大了结果肯定不太行，优化方法就是令:<br>$$<br>t_i&#x3D;s_i-88<br>$$<br>这样目标向量范围就为（-40，40）可以解了。</p>
-<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *</span><br><span class="line"></span><br><span class="line">p = <span class="number">898278915648707936019913202333</span></span><br><span class="line">q = <span class="number">814090608763917394723955024893</span></span><br><span class="line">newm = bytes_to_long(<span class="string">b&#x27;X\xee\x1ey\x88\x01dX\xf6i\x91\x80h\xf4\x1f!\xa7&quot;\x0c\x9a\x06\xc8\x06\x81\x15&#x27;</span>)</span><br><span class="line">n = p * q</span><br><span class="line">c = newm</span><br><span class="line"></span><br><span class="line">prefix = <span class="string">b&quot;DASCTF&#123;&quot;</span></span><br><span class="line">suffix = <span class="string">b&quot;&#125;&quot;</span></span><br><span class="line"><span class="keyword">for</span> le <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">33</span>, <span class="number">50</span>):</span><br><span class="line">    length = le - <span class="built_in">len</span>(prefix) - <span class="built_in">len</span>(suffix)</span><br><span class="line">    <span class="comment">#part1 remove prefix and suffix</span></span><br><span class="line">    c -= <span class="number">256</span>^(<span class="built_in">len</span>(suffix) + length) * bytes_to_long(prefix)</span><br><span class="line">    c -= bytes_to_long(suffix)</span><br><span class="line">    c = c * inverse(<span class="number">256</span>,n) % n</span><br><span class="line"></span><br><span class="line">    L = Matrix(ZZ,length+<span class="number">2</span>,length+<span class="number">2</span>)</span><br><span class="line">    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(length):</span><br><span class="line">        L[i,i] = <span class="number">1</span></span><br><span class="line">        L[i,-<span class="number">1</span>] = <span class="number">256</span>^i</span><br><span class="line">        c -= <span class="number">256</span>^i*<span class="number">88</span></span><br><span class="line"></span><br><span class="line">    L[-<span class="number">2</span>,-<span class="number">2</span>] = <span class="number">1</span></span><br><span class="line">    L[-<span class="number">2</span>,-<span class="number">1</span>] = -c</span><br><span class="line">    L[-<span class="number">1</span>,-<span class="number">1</span>] = n</span><br><span class="line">    L[:,-<span class="number">1</span>:] *= n</span><br><span class="line">    res = L.BKZ()</span><br><span class="line">    <span class="keyword">for</span> i <span class="keyword">in</span> res[:-<span class="number">1</span>]:</span><br><span class="line">        flag = <span class="string">&quot;&quot;</span></span><br><span class="line">        <span class="keyword">if</span>(<span class="built_in">all</span>(<span class="built_in">abs</span>(j) &lt;= <span class="number">40</span> <span class="keyword">for</span> j <span class="keyword">in</span> i[:-<span class="number">2</span>])):</span><br><span class="line">            <span class="keyword">if</span>(i[-<span class="number">2</span>] == <span class="number">1</span>):</span><br><span class="line">                <span class="keyword">for</span> j <span class="keyword">in</span> i[:-<span class="number">2</span>][::-<span class="number">1</span>]:</span><br><span class="line">                    flag += <span class="built_in">chr</span>(<span class="number">88</span> + j)</span><br><span class="line">            <span class="keyword">elif</span> i[-<span class="number">2</span>] == -<span class="number">1</span>:</span><br><span class="line">                <span class="keyword">for</span> j <span class="keyword">in</span> i[:-<span class="number">2</span>][::-<span class="number">1</span>]:</span><br><span class="line">                    flag += <span class="built_in">chr</span>(<span class="number">88</span> - j)</span><br><span class="line">        <span class="keyword">if</span>(flag != <span class="string">&quot;&quot;</span>):</span><br><span class="line">            <span class="built_in">print</span>(flag)</span><br><span class="line">    c = newm</span><br><span class="line"><span class="comment"># o0p5_m3ssaGe_to0_b1g_nv93nd0</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<pre><code class="highlight python"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *
+
+p = <span class="number">898278915648707936019913202333</span>
+q = <span class="number">814090608763917394723955024893</span>
+newm = bytes_to_long(<span class="string">b&#x27;X\xee\x1ey\x88\x01dX\xf6i\x91\x80h\xf4\x1f!\xa7&quot;\x0c\x9a\x06\xc8\x06\x81\x15&#x27;</span>)
+n = p * q
+c = newm
+
+prefix = <span class="string">b&quot;DASCTF&#123;&quot;</span>
+suffix = <span class="string">b&quot;&#125;&quot;</span>
+<span class="keyword">for</span> le <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">33</span>, <span class="number">50</span>):
+    length = le - <span class="built_in">len</span>(prefix) - <span class="built_in">len</span>(suffix)
+    <span class="comment">#part1 remove prefix and suffix</span>
+    c -= <span class="number">256</span>^(<span class="built_in">len</span>(suffix) + length) * bytes_to_long(prefix)
+    c -= bytes_to_long(suffix)
+    c = c * inverse(<span class="number">256</span>,n) % n
+
+    L = Matrix(ZZ,length+<span class="number">2</span>,length+<span class="number">2</span>)
+    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(length):
+        L[i,i] = <span class="number">1</span>
+        L[i,-<span class="number">1</span>] = <span class="number">256</span>^i
+        c -= <span class="number">256</span>^i*<span class="number">88</span>
+
+    L[-<span class="number">2</span>,-<span class="number">2</span>] = <span class="number">1</span>
+    L[-<span class="number">2</span>,-<span class="number">1</span>] = -c
+    L[-<span class="number">1</span>,-<span class="number">1</span>] = n
+    L[:,-<span class="number">1</span>:] *= n
+    res = L.BKZ()
+    <span class="keyword">for</span> i <span class="keyword">in</span> res[:-<span class="number">1</span>]:
+        flag = <span class="string">&quot;&quot;</span>
+        <span class="keyword">if</span>(<span class="built_in">all</span>(<span class="built_in">abs</span>(j) &lt;= <span class="number">40</span> <span class="keyword">for</span> j <span class="keyword">in</span> i[:-<span class="number">2</span>])):
+            <span class="keyword">if</span>(i[-<span class="number">2</span>] == <span class="number">1</span>):
+                <span class="keyword">for</span> j <span class="keyword">in</span> i[:-<span class="number">2</span>][::-<span class="number">1</span>]:
+                    flag += <span class="built_in">chr</span>(<span class="number">88</span> + j)
+            <span class="keyword">elif</span> i[-<span class="number">2</span>] == -<span class="number">1</span>:
+                <span class="keyword">for</span> j <span class="keyword">in</span> i[:-<span class="number">2</span>][::-<span class="number">1</span>]:
+                    flag += <span class="built_in">chr</span>(<span class="number">88</span> - j)
+        <span class="keyword">if</span>(flag != <span class="string">&quot;&quot;</span>):
+            <span class="built_in">print</span>(flag)
+    c = newm
+<span class="comment"># o0p5_m3ssaGe_to0_b1g_nv93nd0</span>
+</code></pre>
 
 <p>由于此题不知道长度所以找了一个范围进行遍历求解，然后找出有意义的输出</p>
 
@@ -336,13 +396,13 @@
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-line"></i>
     </span>
-    <span title="站点总字数">56k</span>
+    <span title="站点总字数">54k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="站点阅读时长">1:41</span>
+    <span title="站点阅读时长">1:38</span>
   </span>
 </div>
 <div class="busuanzi-count">
