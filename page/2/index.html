@@ -152,13 +152,13 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">16</span>
+          <span class="site-state-item-count">17</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
       <div class="site-state-item site-state-categories">
           <a href="/categories/">
-        <span class="site-state-item-count">4</span>
+        <span class="site-state-item-count">5</span>
         <span class="site-state-item-name">分类</span></a>
       </div>
       <div class="site-state-item site-state-tags">
@@ -180,6 +180,461 @@
     </div>
 
     <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://obstacle.top/2025/02/18/hgame2025week2%20crypto.html">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/qq.jpg">
+      <meta itemprop="name" content="瑞典厨师长">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="obstacle的个人空间">
+      <meta itemprop="description" content="世界不是非黑即白,而是一道精致的灰">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="undefined | obstacle的个人空间">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2025/02/18/hgame2025week2%20crypto.html" class="post-title-link" itemprop="url">hgame 2025 week2 crypto</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2025-02-18 23:41:42" itemprop="dateCreated datePublished" datetime="2025-02-18T23:41:42+08:00">2025-02-18</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2025-02-23 20:48:01" itemprop="dateModified" datetime="2025-02-23T20:48:01+08:00">2025-02-23</time>
+    </span>
+
+  
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>13k</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>24 分钟</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>总结一下hgame week2crypto部分。自己虽然学了一段时间，结果week1密码一道没做出来，还是非常遗憾的，所幸week2密码是ak了的</p>
+<h1 id="CRYPTO"><a href="#CRYPTO" class="headerlink" title="CRYPTO"></a>CRYPTO</h1><h2 id="1-ancient-recall"><a href="#1-ancient-recall" class="headerlink" title="1.ancient recall"></a>1.ancient recall</h2><p>题目：</p>
+<pre><code class="highlight python"><span class="keyword">import</span> random
+
+Major_Arcana = [<span class="string">&quot;The Fool&quot;</span>, <span class="string">&quot;The Magician&quot;</span>, <span class="string">&quot;The High Priestess&quot;</span>,<span class="string">&quot;The Empress&quot;</span>, <span class="string">&quot;The Emperor&quot;</span>, <span class="string">&quot;The Hierophant&quot;</span>,<span class="string">&quot;The Lovers&quot;</span>, <span class="string">&quot;The Chariot&quot;</span>, <span class="string">&quot;Strength&quot;</span>,<span class="string">&quot;The Hermit&quot;</span>, <span class="string">&quot;Wheel of Fortune&quot;</span>, <span class="string">&quot;Justice&quot;</span>,<span class="string">&quot;The Hanged Man&quot;</span>, <span class="string">&quot;Death&quot;</span>, <span class="string">&quot;Temperance&quot;</span>,<span class="string">&quot;The Devil&quot;</span>, <span class="string">&quot;The Tower&quot;</span>, <span class="string">&quot;The Star&quot;</span>,<span class="string">&quot;The Moon&quot;</span>, <span class="string">&quot;The Sun&quot;</span>, <span class="string">&quot;Judgement&quot;</span>,<span class="string">&quot;The World&quot;</span>]
+wands = [<span class="string">&quot;Ace of Wands&quot;</span>, <span class="string">&quot;Two of Wands&quot;</span>, <span class="string">&quot;Three of Wands&quot;</span>, <span class="string">&quot;Four of Wands&quot;</span>, <span class="string">&quot;Five of Wands&quot;</span>, <span class="string">&quot;Six of Wands&quot;</span>, <span class="string">&quot;Seven of Wands&quot;</span>, <span class="string">&quot;Eight of Wands&quot;</span>, <span class="string">&quot;Nine of Wands&quot;</span>, <span class="string">&quot;Ten of Wands&quot;</span>, <span class="string">&quot;Page of Wands&quot;</span>, <span class="string">&quot;Knight of Wands&quot;</span>, <span class="string">&quot;Queen of Wands&quot;</span>, <span class="string">&quot;King of Wands&quot;</span>]
+cups = [<span class="string">&quot;Ace of Cups&quot;</span>, <span class="string">&quot;Two of Cups&quot;</span>, <span class="string">&quot;Three of Cups&quot;</span>, <span class="string">&quot;Four of Cups&quot;</span>, <span class="string">&quot;Five of Cups&quot;</span>, <span class="string">&quot;Six of Cups&quot;</span>, <span class="string">&quot;Seven of Cups&quot;</span>, <span class="string">&quot;Eight of Cups&quot;</span>, <span class="string">&quot;Nine of Cups&quot;</span>, <span class="string">&quot;Ten of Cups&quot;</span>, <span class="string">&quot;Page of Cups&quot;</span>, <span class="string">&quot;Knight of Cups&quot;</span>, <span class="string">&quot;Queen of Cups&quot;</span>, <span class="string">&quot;King of Cups&quot;</span>]
+swords = [<span class="string">&quot;Ace of Swords&quot;</span>, <span class="string">&quot;Two of Swords&quot;</span>, <span class="string">&quot;Three of Swords&quot;</span>, <span class="string">&quot;Four of Swords&quot;</span>, <span class="string">&quot;Five of Swords&quot;</span>, <span class="string">&quot;Six of Swords&quot;</span>, <span class="string">&quot;Seven of Swords&quot;</span>, <span class="string">&quot;Eight of Swords&quot;</span>, <span class="string">&quot;Nine of Swords&quot;</span>, <span class="string">&quot;Ten of Swords&quot;</span>, <span class="string">&quot;Page of Swords&quot;</span>, <span class="string">&quot;Knight of Swords&quot;</span>, <span class="string">&quot;Queen of Swords&quot;</span>, <span class="string">&quot;King of Swords&quot;</span>]
+pentacles = [<span class="string">&quot;Ace of Pentacles&quot;</span>, <span class="string">&quot;Two of Pentacles&quot;</span>, <span class="string">&quot;Three of Pentacles&quot;</span>, <span class="string">&quot;Four of Pentacles&quot;</span>, <span class="string">&quot;Five of Pentacles&quot;</span>, <span class="string">&quot;Six of Pentacles&quot;</span>, <span class="string">&quot;Seven of Pentacles&quot;</span>, <span class="string">&quot;Eight of Pentacles&quot;</span>, <span class="string">&quot;Nine of Pentacles&quot;</span>, <span class="string">&quot;Ten of Pentacles&quot;</span>, <span class="string">&quot;Page of Pentacles&quot;</span>, <span class="string">&quot;Knight of Pentacles&quot;</span>, <span class="string">&quot;Queen of Pentacles&quot;</span>, <span class="string">&quot;King of Pentacles&quot;</span>]
+Minor_Arcana = wands + cups + swords + pentacles
+tarot = Major_Arcana + Minor_Arcana
+reversals = [<span class="number">0</span>,-<span class="number">1</span>]
+
+Value = []
+cards = []
+YOUR_initial_FATE = []
+<span class="keyword">while</span> <span class="built_in">len</span>(YOUR_initial_FATE)&lt;<span class="number">5</span>:
+    card = random.choice(tarot)
+    <span class="keyword">if</span> card <span class="keyword">not</span> <span class="keyword">in</span> cards:
+        cards.append(card)
+        <span class="keyword">if</span> card <span class="keyword">in</span> Major_Arcana:
+            k = random.choice(reversals)
+            Value.append(tarot.index(card)^k)
+            <span class="keyword">if</span> k == -<span class="number">1</span>:
+                YOUR_initial_FATE.append(<span class="string">&quot;re-&quot;</span>+card)
+            <span class="keyword">else</span>:
+                YOUR_initial_FATE.append(card)
+        <span class="keyword">else</span>:
+            Value.append(tarot.index(card))
+            YOUR_initial_FATE.append(card)
+    <span class="keyword">else</span>:
+        <span class="keyword">continue</span>
+<span class="built_in">print</span>(<span class="string">&quot;Oops!lets reverse 1T!&quot;</span>)
+
+FLAG=(<span class="string">&quot;hgame&#123;&quot;</span>+<span class="string">&quot;&amp;&quot;</span>.join(YOUR_initial_FATE)+<span class="string">&quot;&#125;&quot;</span>).replace(<span class="string">&quot; &quot;</span>,<span class="string">&quot;_&quot;</span>)
+
+YOUR_final_Value = Value
+<span class="keyword">def</span> <span class="title function_">Fortune_wheel</span>(<span class="params">FATE</span>):
+    FATEd = [FATE[i]+FATE[(i+<span class="number">1</span>)%<span class="number">5</span>] <span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="built_in">len</span>(FATE))]
+    <span class="keyword">return</span> FATEd
+
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">250</span>):
+    YOUR_final_Value = Fortune_wheel(YOUR_final_Value)
+<span class="built_in">print</span>(YOUR_final_Value)
+YOUR_final_FATE = []
+<span class="keyword">for</span> i <span class="keyword">in</span> YOUR_final_Value:
+    YOUR_final_FATE.append(tarot[i%<span class="number">78</span>])
+<span class="built_in">print</span>(<span class="string">&quot;Your destiny changed!\n&quot;</span>,<span class="string">&quot;,&quot;</span>.join(YOUR_final_FATE))
+<span class="built_in">print</span>(<span class="string">&quot;oh,now you GET th3 GOOd lU&gt;k,^^&quot;</span>)
+<span class="string">&quot;&quot;&quot;</span>
+<span class="string">Oops!lets reverse 1T!</span>
+<span class="string">[2532951952066291774890498369114195917240794704918210520571067085311474675019, 2532951952066291774890327666074100357898023013105443178881294700381509795270, 2532951952066291774890554459287276604903130315859258544173068376967072335730, 2532951952066291774890865328241532885391510162611534514014409174284299139015, 2532951952066291774890830662608134156017946376309989934175833913921142609334]</span>
+<span class="string">Your destiny changed!</span>
+<span class="string"> Eight of Cups,Ace of Cups,Strength,The Chariot,Five of Swords</span>
+<span class="string">oh,now you GET th3 GOOd lU&gt;k,^^</span>
+<span class="string">&quot;&quot;&quot;</span></code></pre>
+
+<p>emmmm,自己看不太懂，但题目应该比较简单，丢给ai直接解出来（</p>
+<pre><code class="highlight python">Major_Arcana = [<span class="string">&quot;The Fool&quot;</span>, <span class="string">&quot;The Magician&quot;</span>, <span class="string">&quot;The High Priestess&quot;</span>,<span class="string">&quot;The Empress&quot;</span>, <span class="string">&quot;The Emperor&quot;</span>, <span class="string">&quot;The Hierophant&quot;</span>,<span class="string">&quot;The Lovers&quot;</span>, <span class="string">&quot;The Chariot&quot;</span>, <span class="string">&quot;Strength&quot;</span>,<span class="string">&quot;The Hermit&quot;</span>, <span class="string">&quot;Wheel of Fortune&quot;</span>, <span class="string">&quot;Justice&quot;</span>,<span class="string">&quot;The Hanged Man&quot;</span>, <span class="string">&quot;Death&quot;</span>, <span class="string">&quot;Temperance&quot;</span>,<span class="string">&quot;The Devil&quot;</span>, <span class="string">&quot;The Tower&quot;</span>, <span class="string">&quot;The Star&quot;</span>,<span class="string">&quot;The Moon&quot;</span>, <span class="string">&quot;The Sun&quot;</span>, <span class="string">&quot;Judgement&quot;</span>,<span class="string">&quot;The World&quot;</span>]
+wands = [<span class="string">&quot;Ace of Wands&quot;</span>, <span class="string">&quot;Two of Wands&quot;</span>, <span class="string">&quot;Three of Wands&quot;</span>, <span class="string">&quot;Four of Wands&quot;</span>, <span class="string">&quot;Five of Wands&quot;</span>, <span class="string">&quot;Six of Wands&quot;</span>, <span class="string">&quot;Seven of Wands&quot;</span>, <span class="string">&quot;Eight of Wands&quot;</span>, <span class="string">&quot;Nine of Wands&quot;</span>, <span class="string">&quot;Ten of Wands&quot;</span>, <span class="string">&quot;Page of Wands&quot;</span>, <span class="string">&quot;Knight of Wands&quot;</span>, <span class="string">&quot;Queen of Wands&quot;</span>, <span class="string">&quot;King of Wands&quot;</span>]
+cups = [<span class="string">&quot;Ace of Cups&quot;</span>, <span class="string">&quot;Two of Cups&quot;</span>, <span class="string">&quot;Three of Cups&quot;</span>, <span class="string">&quot;Four of Cups&quot;</span>, <span class="string">&quot;Five of Cups&quot;</span>, <span class="string">&quot;Six of Cups&quot;</span>, <span class="string">&quot;Seven of Cups&quot;</span>, <span class="string">&quot;Eight of Cups&quot;</span>, <span class="string">&quot;Nine of Cups&quot;</span>, <span class="string">&quot;Ten of Cups&quot;</span>, <span class="string">&quot;Page of Cups&quot;</span>, <span class="string">&quot;Knight of Cups&quot;</span>, <span class="string">&quot;Queen of Cups&quot;</span>, <span class="string">&quot;King of Cups&quot;</span>]
+swords = [<span class="string">&quot;Ace of Swords&quot;</span>, <span class="string">&quot;Two of Swords&quot;</span>, <span class="string">&quot;Three of Swords&quot;</span>, <span class="string">&quot;Four of Swords&quot;</span>, <span class="string">&quot;Five of Swords&quot;</span>, <span class="string">&quot;Six of Swords&quot;</span>, <span class="string">&quot;Seven of Swords&quot;</span>, <span class="string">&quot;Eight of Swords&quot;</span>, <span class="string">&quot;Nine of Swords&quot;</span>, <span class="string">&quot;Ten of Swords&quot;</span>, <span class="string">&quot;Page of Swords&quot;</span>, <span class="string">&quot;Knight of Swords&quot;</span>, <span class="string">&quot;Queen of Swords&quot;</span>, <span class="string">&quot;King of Swords&quot;</span>]
+pentacles = [<span class="string">&quot;Ace of Pentacles&quot;</span>, <span class="string">&quot;Two of Pentacles&quot;</span>, <span class="string">&quot;Three of Pentacles&quot;</span>, <span class="string">&quot;Four of Pentacles&quot;</span>, <span class="string">&quot;Five of Pentacles&quot;</span>, <span class="string">&quot;Six of Pentacles&quot;</span>, <span class="string">&quot;Seven of Pentacles&quot;</span>, <span class="string">&quot;Eight of Pentacles&quot;</span>, <span class="string">&quot;Nine of Pentacles&quot;</span>, <span class="string">&quot;Ten of Pentacles&quot;</span>, <span class="string">&quot;Page of Pentacles&quot;</span>, <span class="string">&quot;Knight of Pentacles&quot;</span>, <span class="string">&quot;Queen of Pentacles&quot;</span>, <span class="string">&quot;King of Pentacles&quot;</span>]
+Minor_Arcana = wands + cups + swords + pentacles
+tarot = Major_Arcana + Minor_Arcana
+<span class="keyword">def</span> <span class="title function_">reverse_step</span>(<span class="params">B</span>):
+    B0, B1, B2, B3, B4 = B
+    numerator = B0 + B1 + B3 - B2 - B4
+    <span class="keyword">if</span> numerator % <span class="number">2</span> != <span class="number">0</span>:
+        <span class="keyword">raise</span> ValueError(<span class="string">&quot;奇数无法整除&quot;</span>)
+    A1 = numerator // <span class="number">2</span>
+    A0 = B0 - A1
+    A2 = B1 - A1
+    A3 = B2 - A2
+    A4 = B3 - A3
+    <span class="keyword">if</span> A4 + A0 != B4:
+        <span class="keyword">raise</span> ValueError(<span class="string">&quot;验证失败&quot;</span>)
+    <span class="keyword">return</span> [A0, A1, A2, A3, A4]
+final_values = [
+    <span class="number">2532951952066291774890498369114195917240794704918210520571067085311474675019</span>,
+    <span class="number">2532951952066291774890327666074100357898023013105443178881294700381509795270</span>,
+    <span class="number">2532951952066291774890554459287276604903130315859258544173068376967072335730</span>,
+    <span class="number">2532951952066291774890865328241532885391510162611534514014409174284299139015</span>,
+    <span class="number">2532951952066291774890830662608134156017946376309989934175833913921142609334</span>
+]
+current = final_values.copy()
+<span class="keyword">for</span> _ <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">250</span>):
+    current = reverse_step(current)
+<span class="keyword">def</span> <span class="title function_">get_card</span>(<span class="params">v</span>):
+    <span class="keyword">for</span> k <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">22</span>):
+        <span class="keyword">if</span> k ^ -<span class="number">1</span> == v:
+            <span class="keyword">return</span> <span class="string">f&quot;re-<span class="subst">&#123;Major_Arcana[k]&#125;</span>&quot;</span>
+    index = v % <span class="number">78</span>
+    card = tarot[index]
+    <span class="keyword">if</span> card <span class="keyword">in</span> Major_Arcana <span class="keyword">and</span> v == index:
+        <span class="keyword">return</span> card
+    <span class="keyword">return</span> card
+cards = [get_card(v) <span class="keyword">for</span> v <span class="keyword">in</span> current]
+flag = <span class="string">&quot;hgame&#123;&quot;</span> + <span class="string">&quot;&amp;&quot;</span>.join(cards).replace(<span class="string">&quot; &quot;</span>, <span class="string">&quot;_&quot;</span>) + <span class="string">&quot;&#125;&quot;</span>
+<span class="built_in">print</span>(flag)
+<span class="comment">#hgame&#123;re-The_Moon&amp;re-The_Sun&amp;Judgement&amp;re-Temperance&amp;Six_of_Cups&#125;</span></code></pre>
+
+<h2 id="2-Intergalactic-Bound"><a href="#2-Intergalactic-Bound" class="headerlink" title="2.Intergalactic Bound"></a>2.Intergalactic Bound</h2><p>题目：</p>
+<pre><code class="highlight python"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *
+<span class="keyword">from</span> Crypto.Cipher <span class="keyword">import</span> AES
+<span class="keyword">from</span> Crypto.Util.Padding <span class="keyword">import</span> pad
+<span class="keyword">from</span> random <span class="keyword">import</span> randint
+<span class="keyword">import</span> hashlib
+<span class="keyword">from</span> secrets <span class="keyword">import</span> flag
+
+<span class="keyword">def</span> <span class="title function_">add_THCurve</span>(<span class="params">P, Q</span>):
+    <span class="keyword">if</span> P == (<span class="number">0</span>, <span class="number">0</span>):
+        <span class="keyword">return</span> Q
+    <span class="keyword">if</span> Q == (<span class="number">0</span>, <span class="number">0</span>):
+        <span class="keyword">return</span> P
+    x1, y1 = P
+    x2, y2 = Q
+    x3 = (x1 - y1 ** <span class="number">2</span> * x2 * y2) * <span class="built_in">pow</span>(a * x1 * y1 * x2 ** <span class="number">2</span> - y2, -<span class="number">1</span>, p) % p
+    y3 = (y1 * y2 ** <span class="number">2</span> - a * x1 ** <span class="number">2</span> * x2) * <span class="built_in">pow</span>(a * x1 * y1 * x2 ** <span class="number">2</span> - y2, -<span class="number">1</span>, p) % p
+    <span class="keyword">return</span> x3, y3
+
+
+<span class="keyword">def</span> <span class="title function_">mul_THCurve</span>(<span class="params">n, P</span>):
+    R = (<span class="number">0</span>, <span class="number">0</span>)
+    <span class="keyword">while</span> n &gt; <span class="number">0</span>:
+        <span class="keyword">if</span> n % <span class="number">2</span> == <span class="number">1</span>:
+            R = add_THCurve(R, P)
+        P = add_THCurve(P, P)
+        n = n // <span class="number">2</span>
+    <span class="keyword">return</span> R
+
+
+p = getPrime(<span class="number">96</span>)
+a = randint(<span class="number">1</span>, p)
+G = (randint(<span class="number">1</span>,p), randint(<span class="number">1</span>,p))
+d = (a*G[<span class="number">0</span>]^<span class="number">3</span>+G[<span class="number">1</span>]^<span class="number">3</span>+<span class="number">1</span>)%p*inverse(G[<span class="number">0</span>]*G[<span class="number">1</span>],p)%p
+x = randint(<span class="number">1</span>, p)
+Q = mul_THCurve(x, G)
+<span class="built_in">print</span>(<span class="string">f&quot;p = <span class="subst">&#123;p&#125;</span>&quot;</span>)
+<span class="built_in">print</span>(<span class="string">f&quot;G = <span class="subst">&#123;G&#125;</span>&quot;</span>)
+<span class="built_in">print</span>(<span class="string">f&quot;Q = <span class="subst">&#123;Q&#125;</span>&quot;</span>)
+
+key = hashlib.sha256(<span class="built_in">str</span>(x).encode()).digest()
+cipher = AES.new(key, AES.MODE_ECB)
+flag = pad(flag,<span class="number">16</span>)
+ciphertext = cipher.encrypt(flag)
+<span class="built_in">print</span>(<span class="string">f&quot;ciphertext=<span class="subst">&#123;ciphertext&#125;</span>&quot;</span>)
+
+<span class="string">&quot;&quot;&quot;</span>
+<span class="string">p = 55099055368053948610276786301</span>
+<span class="string">G = (19663446762962927633037926740, 35074412430915656071777015320)</span>
+<span class="string">Q = (26805137673536635825884330180, 26376833112609309475951186883)</span>
+<span class="string">ciphertext=b&quot;k\xe8\xbe\x94\x9e\xfc\xe2\x9e\x97\xe5\xf3\x04&#x27;\x8f\xb2\x01T\x06\x88\x04\xeb3Jl\xdd Pk$\x00:\xf5&quot;</span>
+<span class="string">&quot;&quot;&quot;</span></code></pre>
+
+<p>add_THcurve部分符合符合<a target="_blank" rel="noopener" href="https://www.hyperelliptic.org/EFD/g1p/auto-twistedhessian.html">https://www.hyperelliptic.org/EFD/g1p/auto-twistedhessian.html</a> 的定义。 所以按照文章里套换元 x’&#x3D;X&#x2F;Z y’&#x3D;Y&#x2F;Z 得到 a<em>x’^3+y’^3+z’^3&#x3D;d</em>x’<em>y’</em>z’这样构造出了齐次式子之后就可以构造椭圆曲线了。所以现在只需要求a的值即可代入脚本求解。因为</p>
+<pre><code class="highlight python">d = (a*G[<span class="number">0</span>]^<span class="number">3</span>+G[<span class="number">1</span>]^<span class="number">3</span>+<span class="number">1</span>)%p*inverse(G[<span class="number">0</span>]*G[<span class="number">1</span>],p)%p</code></pre>
+
+<p>利用G和Q构造方程解出a</p>
+<pre><code class="highlight python">p = <span class="number">55099055368053948610276786301</span>
+Gx = <span class="number">19663446762962927633037926740</span>
+Gy = <span class="number">35074412430915656071777015320</span>
+Qx = <span class="number">26805137673536635825884330180</span>
+Qy = <span class="number">26376833112609309475951186883</span>
+<span class="comment"># 计算 Gy^3 + 1 mod p</span>
+Gy_cubed = <span class="built_in">pow</span>(Gy, <span class="number">3</span>, p)
+Gy_cubed_plus_1 = (Gy_cubed + <span class="number">1</span>) % p
+<span class="comment"># 计算 Qy^3 + 1 mod p</span>
+Qy_cubed = <span class="built_in">pow</span>(Qy, <span class="number">3</span>, p)
+Qy_cubed_plus_1 = (Qy_cubed + <span class="number">1</span>) % p
+<span class="comment"># 计算分子：(Gy^3+1)*Qx*Qy - (Qy^3+1)*Gx*Gy mod p</span>
+term1 = (Gy_cubed_plus_1 * Qx) % p
+term1 = (term1 * Qy) % p
+term2 = (Qy_cubed_plus_1 * Gx) % p
+term2 = (term2 * Gy) % p
+numerator = (term1 - term2) % p
+<span class="comment"># 计算分母：Qx^3*Gx*Gy - Gx^3*Qx*Qy mod p</span>
+Qx_cubed = <span class="built_in">pow</span>(Qx, <span class="number">3</span>, p)
+term3 = (Qx_cubed * Gx) % p
+term3 = (term3 * Gy) % p
+Gx_cubed = <span class="built_in">pow</span>(Gx, <span class="number">3</span>, p)
+term4 = (Gx_cubed * Qx) % p
+term4 = (term4 * Qy) % p
+denominator = (term3 - term4) % p
+<span class="comment"># 计算逆元</span>
+inv_denominator = <span class="built_in">pow</span>(denominator, -<span class="number">1</span>, p)
+a = (numerator * inv_denominator) % p
+<span class="built_in">print</span>(a)
+<span class="comment">#a=39081810733380615260725035189</span></code></pre>
+
+<p>求得a的值构建出椭圆曲线后使用 Pohlig Hellman 即可解出 Q &#x3D; xG 中的 x</p>
+<pre><code class="highlight python"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *
+a = <span class="number">39081810733380615260725035189</span>
+p = <span class="number">55099055368053948610276786301</span>
+P = (<span class="number">19663446762962927633037926740</span>, <span class="number">35074412430915656071777015320</span>)
+Q = (<span class="number">26805137673536635825884330180</span>, <span class="number">26376833112609309475951186883</span>)
+d = (a * Q[<span class="number">0</span>] ** <span class="number">3</span> + Q[<span class="number">1</span>] ** <span class="number">3</span> + <span class="number">1</span>) * inverse(Q[<span class="number">0</span>] * Q[<span class="number">1</span>], p) % p
+<span class="comment"># construct ECC to get a solution of aX^3+Y^3+Z^3=dXYZ</span>
+R.&lt;x,y,z&gt; = Zmod(p)[]
+cubic = a * x^<span class="number">3</span> + y^<span class="number">3</span> + z^<span class="number">3</span> - d*x*y*z
+E = EllipticCurve_from_cubic(cubic,morphism=<span class="literal">True</span>)
+P = E(P)
+Q = E(Q)
+P_ord = P.order()
+<span class="keyword">def</span> <span class="title function_">Pohlig_Hellman</span>(<span class="params">n, P, Q</span>):
+    <span class="keyword">return</span> discrete_log(Q, P, <span class="built_in">ord</span>=n, operation=<span class="string">&#x27;+&#x27;</span>)
+x = Pohlig_Hellman(P_ord,P,Q)
+<span class="built_in">print</span>(x)
+<span class="comment">#x=2633177798829352921583206736</span></code></pre>
+
+<pre><code class="highlight python"><span class="keyword">import</span> hashlib
+<span class="keyword">from</span> Crypto.Cipher <span class="keyword">import</span> AES
+<span class="keyword">from</span> Crypto.Util.Padding <span class="keyword">import</span> unpad
+x = <span class="number">2633177798829352921583206736</span>
+key = hashlib.sha256(<span class="built_in">str</span>(x).encode()).digest()
+cipher = AES.new(key, AES.MODE_ECB)
+ciphertext = <span class="string">b&quot;k\xe8\xbe\x94\x9e\xfc\xe2\x9e\x97\xe5\xf3\x04&#x27;\x8f\xb2\x01T\x06\x88\x04\xeb3Jl\xdd Pk$\x00:\xf5&quot;</span>
+decrypted_flag = unpad(cipher.decrypt(ciphertext), <span class="number">16</span>)
+<span class="built_in">print</span>(<span class="string">f&quot;解密后的数据: <span class="subst">&#123;decrypted_flag&#125;</span>&quot;</span>)
+<span class="comment">#解密后的数据: b&#x27;hgame&#123;N0th1ng_bu7_up_Up_UP!&#125;&#x27;</span></code></pre>
+
+<h2 id="3-Spica"><a href="#3-Spica" class="headerlink" title="3.Spica"></a>3.Spica</h2><p>题目：</p>
+<pre><code class="highlight python"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> getPrime, long_to_bytes,bytes_to_long
+<span class="keyword">from</span> secrets <span class="keyword">import</span> flag
+<span class="keyword">from</span> sage.<span class="built_in">all</span> <span class="keyword">import</span> *
+
+<span class="keyword">def</span> <span class="title function_">derive_M</span>(<span class="params">n</span>):
+    iota=<span class="number">0.035</span>
+    Mbits=<span class="built_in">int</span>(<span class="number">2</span> * iota * n^<span class="number">2</span> + n * log(n,<span class="number">2</span>))
+    M = random_prime(<span class="number">2</span>^Mbits, proof = <span class="literal">False</span>, lbound = <span class="number">2</span>^(Mbits - <span class="number">1</span>))
+    <span class="keyword">return</span> Integer(M)
+
+m = bytes_to_long(flag).bit_length()
+n = <span class="number">70</span>
+p = derive_M(n)
+
+
+F = GF(p)
+x = random_matrix(F, <span class="number">1</span>, n)
+A = random_matrix(ZZ, n, m, x=<span class="number">0</span>, y=<span class="number">2</span>)
+A[randint(<span class="number">0</span>, n-<span class="number">1</span>)] = vector(ZZ, <span class="built_in">list</span>(<span class="built_in">bin</span>(bytes_to_long(flag))[<span class="number">2</span>:]))
+h = x*A
+
+<span class="keyword">with</span> <span class="built_in">open</span>(<span class="string">&quot;data.txt&quot;</span>, <span class="string">&quot;w&quot;</span>) <span class="keyword">as</span> file:
+    file.write(<span class="built_in">str</span>(m) + <span class="string">&quot;\n&quot;</span>)
+    file.write(<span class="built_in">str</span>(p) + <span class="string">&quot;\n&quot;</span>)
+    <span class="keyword">for</span> item <span class="keyword">in</span> h:
+        file.write(<span class="built_in">str</span>(item) + <span class="string">&quot;\n&quot;</span>)</code></pre>
+
+<p>隐子集和问题（HSSP &#x2F; Hidden Subset Sum Problem）。解题参考：<a target="_blank" rel="noopener" href="https://yanmo312.github.io/2022/11/26/gemima_6/#%E4%B8%89%E3%80%81%E9%9A%90%E5%AD%90%E9%9B%86%E5%92%8C%E9%97%AE%E9%A2%98%EF%BC%88HSSP-Hidden-Subset-Sum-Problem%EF%BC%89">https://yanmo312.github.io/2022/11/26/gemima_6/#%E4%B8%89%E3%80%81%E9%9A%90%E5%AD%90%E9%9B%86%E5%92%8C%E9%97%AE%E9%A2%98%EF%BC%88HSSP-Hidden-Subset-Sum-Problem%EF%BC%89</a></p>
+<pre><code class="highlight python"><span class="keyword">from</span> Crypto.Util.number <span class="keyword">import</span> *
+<span class="keyword">from</span> sage.<span class="built_in">all</span> <span class="keyword">import</span> *
+<span class="keyword">import</span> time
+<span class="keyword">def</span> <span class="title function_">read_data</span>(<span class="params">filename</span>):
+    <span class="keyword">with</span> <span class="built_in">open</span>(filename, <span class="string">&#x27;r&#x27;</span>) <span class="keyword">as</span> f:
+        m = <span class="built_in">int</span>(f.readline().strip())
+        n = <span class="number">70</span>
+        p = <span class="built_in">int</span>(f.readline().strip())
+        h_line = f.readline().strip() 
+        w = <span class="built_in">list</span>(<span class="built_in">map</span>(<span class="built_in">int</span>, h_line[<span class="number">1</span>:-<span class="number">1</span>].split(<span class="string">&#x27;, &#x27;</span>))) 
+    <span class="keyword">return</span> m, n, p, w
+<span class="comment"># 生成 orthoLattice 的相关函数</span>
+<span class="keyword">def</span> <span class="title function_">orthoLattice</span>(<span class="params">b, x0</span>):
+    m = b.length()
+    M = Matrix(ZZ, m, m)
+    <span class="comment"># 生成正交矩阵</span>
+    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">1</span>, m):
+        M[i, i] = <span class="number">1</span>
+    M[<span class="number">1</span>:m, <span class="number">0</span>] = -b[<span class="number">1</span>:m] * inverse_mod(b[<span class="number">0</span>], x0)
+    M[<span class="number">0</span>, <span class="number">0</span>] = x0
+    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">1</span>, m):
+        M[i, <span class="number">0</span>] = mod(M[i, <span class="number">0</span>], x0)
+    <span class="keyword">return</span> M
+<span class="keyword">def</span> <span class="title function_">allpmones</span>(<span class="params">v</span>):
+    <span class="keyword">return</span> <span class="built_in">len</span>([vj <span class="keyword">for</span> vj <span class="keyword">in</span> v <span class="keyword">if</span> vj <span class="keyword">in</span> [-<span class="number">1</span>, <span class="number">0</span>, <span class="number">1</span>]]) == <span class="built_in">len</span>(v)
+<span class="keyword">def</span> <span class="title function_">allones</span>(<span class="params">v</span>):
+    <span class="keyword">if</span> <span class="built_in">all</span>(vj <span class="keyword">in</span> (<span class="number">0</span>, <span class="number">1</span>) <span class="keyword">for</span> vj <span class="keyword">in</span> v):
+        <span class="keyword">return</span> v
+    <span class="keyword">if</span> <span class="built_in">all</span>(vj <span class="keyword">in</span> (<span class="number">0</span>, -<span class="number">1</span>) <span class="keyword">for</span> vj <span class="keyword">in</span> v):
+        <span class="keyword">return</span> -v
+    <span class="keyword">return</span> <span class="literal">None</span>
+<span class="comment"># 恢复只包含 &#123;0,1&#125; 或 &#123;-1,0,1&#125; 的向量</span>
+<span class="keyword">def</span> <span class="title function_">recoverBinary</span>(<span class="params">M5</span>):
+    lv = [allones(vi) <span class="keyword">for</span> vi <span class="keyword">in</span> M5 <span class="keyword">if</span> allones(vi)]
+    n = M5.nrows()
+    <span class="keyword">for</span> v <span class="keyword">in</span> lv:
+        <span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(n):
+            nv = allones(M5[i] - v)
+            <span class="keyword">if</span> nv <span class="keyword">and</span> nv <span class="keyword">not</span> <span class="keyword">in</span> lv:
+                lv.append(nv)
+            nv = allones(M5[i] + v)
+            <span class="keyword">if</span> nv <span class="keyword">and</span> nv <span class="keyword">not</span> <span class="keyword">in</span> lv:
+                lv.append(nv)
+    <span class="keyword">return</span> Matrix(lv)
+<span class="keyword">def</span> <span class="title function_">kernelLLL</span>(<span class="params">M</span>):
+    n = M.nrows()
+    m = M.ncols()
+    <span class="keyword">if</span> m &lt; <span class="number">2</span> * n:
+        <span class="keyword">return</span> M.right_kernel().matrix()
+    K = <span class="number">2</span> ^ (m // <span class="number">2</span>) * M.height()
+    MB = Matrix(ZZ, m + n, m)
+    MB[:n] = K * M
+    MB[n:] = identity_matrix(m)
+    MB2 = MB.T.LLL().T
+    <span class="keyword">assert</span> MB2[:n, : m - n] == <span class="number">0</span>
+    Ke = MB2[n:, : m - n].T
+    <span class="keyword">return</span> Ke
+<span class="keyword">def</span> <span class="title function_">attack</span>(<span class="params">m, n, p, w</span>):
+    <span class="built_in">print</span>(<span class="string">&quot;n =&quot;</span>, n, <span class="string">&quot;m =&quot;</span>, m)
+    iota = <span class="number">0.035</span>
+    nx0 = <span class="built_in">int</span>(<span class="number">2</span> * iota * n^<span class="number">2</span> + n * log(n, <span class="number">2</span>))
+    <span class="built_in">print</span>(<span class="string">&quot;nx0 =&quot;</span>, nx0)
+    x0 = p
+    b = vector(w)
+    M = orthoLattice(b, x0)
+    t = time.time()
+    M2 = M.LLL()
+    <span class="built_in">print</span>(<span class="string">&quot;LLL step1: %.1f&quot;</span> % (time.time() - t))
+    MOrtho = M2[: m - n]
+    <span class="built_in">print</span>(<span class="string">&quot;log(Height, 2) = &quot;</span>, <span class="built_in">int</span>(log(MOrtho.height(), <span class="number">2</span>)))
+    t2 = time.time()
+    ke = kernelLLL(MOrtho)
+    <span class="built_in">print</span>(<span class="string">&quot;Kernel: %.1f&quot;</span> % (time.time() - t2))
+    <span class="keyword">if</span> n &gt; <span class="number">170</span>:
+        <span class="keyword">return</span>
+    beta = <span class="number">2</span>
+    tbk = time.time()
+    <span class="keyword">while</span> beta &lt; n:
+        <span class="keyword">if</span> beta == <span class="number">2</span>:
+            M5 = ke.LLL()
+        <span class="keyword">else</span>:
+            M5 = M5.BKZ(block_size=beta)
+        <span class="keyword">if</span> <span class="built_in">len</span>([<span class="literal">True</span> <span class="keyword">for</span> v <span class="keyword">in</span> M5 <span class="keyword">if</span> allpmones(v)]) == n:
+            <span class="keyword">break</span>
+        <span class="keyword">if</span> beta == <span class="number">2</span>:
+            beta = <span class="number">10</span>
+        <span class="keyword">else</span>:
+            beta += <span class="number">10</span>
+    <span class="built_in">print</span>(<span class="string">&quot;BKZ beta=%d: %.1f&quot;</span> % (beta, time.time() - tbk))
+    t2 = time.time()
+    MB = recoverBinary(M5)
+    <span class="built_in">print</span>(<span class="string">&quot;Recovery: %.1f&quot;</span> % (time.time() - t2))
+    <span class="built_in">print</span>(<span class="string">&quot;Number of recovered vector = &quot;</span>, MB.nrows())
+    <span class="built_in">print</span>(<span class="string">&quot;Number of recovered vector.T = &quot;</span>, MB.ncols())
+    <span class="keyword">return</span> MB
+m, n, p, w = read_data(<span class="string">&#x27;data.txt&#x27;</span>)
+res = attack(m, n, p, w)
+<span class="keyword">def</span> <span class="title function_">bits_to_long</span>(<span class="params">bits</span>):
+    <span class="keyword">return</span> <span class="built_in">int</span>(<span class="string">&#x27;&#x27;</span>.join(<span class="built_in">str</span>(bit) <span class="keyword">for</span> bit <span class="keyword">in</span> bits), <span class="number">2</span>)
+<span class="keyword">def</span> <span class="title function_">extract_flags</span>(<span class="params">MB</span>):
+    flags = []
+    <span class="comment"># 遍历 MB 的每一行，将每一行转换为一个二进制数字</span>
+    <span class="keyword">for</span> row <span class="keyword">in</span> MB:
+        flag_bits = [<span class="built_in">int</span>(element) <span class="keyword">for</span> element <span class="keyword">in</span> row]  <span class="comment"># 获取每行的二进制位</span>
+        flag_long = bits_to_long(flag_bits)  <span class="comment"># 转换为整数</span>
+        flag = long_to_bytes(flag_long)  <span class="comment"># 转换为字节串</span>
+        flags.append(flag)    
+    <span class="keyword">return</span> flags
+flags = extract_flags(res)
+<span class="keyword">for</span> flag <span class="keyword">in</span> flags:
+    <span class="built_in">print</span>(<span class="string">f&quot;Recovered flag: <span class="subst">&#123;flag&#125;</span>&quot;</span>)
+<span class="comment">#Recovered flag: b&#x27;hgame&#123;U_f0und_3he_5pec14l_0n3!&#125;&#x27;</span></code></pre>
+
+<p>感觉代码最后加个对flag的处理，判断只有符合hgame{}格式的flag输出会好点（但数据不是很大，还是一眼就从输出里找到正确flag）。输出部分还是很好找的是吧（</p>
+<p>最后说明这是第一次尝试写wp，肯定有很多不足之处，会继续在日后一点一点完善这个过程。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
 
     
 
@@ -980,13 +1435,13 @@ cat</code></pre>
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-line"></i>
     </span>
-    <span title="站点总字数">54k</span>
+    <span title="站点总字数">56k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="站点阅读时长">1:38</span>
+    <span title="站点阅读时长">1:42</span>
   </span>
 </div>
 <div class="busuanzi-count">
